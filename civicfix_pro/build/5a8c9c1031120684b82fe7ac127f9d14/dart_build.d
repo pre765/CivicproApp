@@ -1,0 +1,1 @@
+ /home/shinichiro/AndroidApp/civicfix_pro/build/5a8c9c1031120684b82fe7ac127f9d14/dart_build_result.json:  /home/shinichiro/AndroidApp/civicfix_pro/.dart_tool/package_config.json /home/shinichiro/AndroidApp/civicfix_pro/pubspec.yaml /home/shinichiro/snap/flutter/common/flutter/bin/cache/dart-sdk/version
